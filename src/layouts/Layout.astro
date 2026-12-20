@@ -12,6 +12,9 @@ const {
   title = "AgentHub - AI 에이전트 스킬, MCP 도구 & 플러그인 디렉토리", 
   description = "오픈소스 AI 에이전트 스킬, Model Context Protocol (MCP) 서버, 브라우저 확장 프로그램, 플러그인을 발견하고 공유하세요. 데이터베이스 없이 커뮤니티 기반으로 운영됩니다."
 } = Astro.props;
+
+// Google Analytics 4 (GA4) 측정 ID
+const GA_MEASUREMENT_ID = 'G-4W8VHVETKW';
 ---
 
 <!doctype html>
@@ -34,6 +37,15 @@ const {
     </script>
     <meta name="theme-color" content="#0c0e14" media="(prefers-color-scheme: dark)" />
     <meta name="theme-color" content="#f3f5fa" media="(prefers-color-scheme: light)" />
+
+    <!-- Google Analytics 4 (gtag.js) -->
+    <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}></script>
+    <script is:inline define:vars={{ GA_MEASUREMENT_ID }}>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', GA_MEASUREMENT_ID);
+    </script>
     
     <!-- SEO Optimization -->
     <title>{title}</title>
