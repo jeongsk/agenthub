@@ -18,5 +18,8 @@
     "astro": "^7.5.1",
     "dompurify": "^3.4.5",
     "marked": "^18.0.4"
+  },
+  "overrides": {
+    "domutils": "^4.1.0"
   }
 }
