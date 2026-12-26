@@ -35,6 +35,13 @@ const categoryTabs: TabDef[] = CATEGORY_IDS.map((cid) => {
 ---
 
 <Layout
+  jsonLd={[{
+    '@type': 'WebSite',
+    name: 'AgentHub',
+    url: new URL('/', Astro.site).href,
+    inLanguage: 'ko',
+    description: '오픈소스 MCP 서버, 에이전트 스킬, 하네스, 유틸리티, 플러그인, 브라우저 확장을 모은 GitHub PR 기반 레지스트리.',
+  }]}
   title="AgentHub - AI 에이전트 도구 & 리소스 디렉토리"
   description="오픈소스 MCP 서버, 에이전트 스킬, 하네스, 유틸리티, 플러그인, 브라우저 확장을 발견하고 공유하세요. 데이터베이스가 필요 없는 GitHub PR 기반 레지스트리입니다."
 >

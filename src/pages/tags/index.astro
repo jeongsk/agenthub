@@ -1,4 +1,5 @@
 ---
+import { breadcrumbLd, pageLd } from '../../lib/seo';
 import Layout from '../../layouts/Layout.astro';
 import * as Icons from '@lucide/astro';
 import { getAllTags, tagBucketSize, TAG_THRESHOLD } from '../../lib/tags';
@@ -17,6 +18,7 @@ const BUCKET_REM = [0.85, 0.95, 1.1, 1.35, 1.65];
 ---
 
 <Layout
+  jsonLd={[pageLd('CollectionPage', '태그', Astro.url, Astro.site), breadcrumbLd(Astro.site, [['태그', Astro.url.pathname]])]}
   title="태그 - AgentHub | AI 에이전트 도구를 태그로 탐색"
   description="claude-code, mcp, cli, multi-agent 등 태그로 AI 에이전트 도구를 탐색하세요. 전체 태그 목록과 각 태그별 도구 모음을 제공합니다."
 >

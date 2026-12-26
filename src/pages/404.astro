@@ -1,0 +1,24 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="페이지를 찾을 수 없습니다 - AgentHub" description="요청한 페이지가 없습니다." noindex>
+  <div class="container not-found">
+    <h1>404</h1>
+    <p>요청한 페이지를 찾을 수 없습니다.</p>
+    <a href="/">디렉토리로 돌아가기</a>
+  </div>
+</Layout>
+
+<style>
+  .not-found {
+    text-align: center;
+    padding: 4rem 1rem;
+  }
+  .not-found p {
+    margin: 1rem 0 1.5rem;
+  }
+  .not-found a {
+    color: rgb(var(--accent-cyan-link));
+  }
+</style>
