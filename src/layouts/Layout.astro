@@ -50,7 +50,6 @@ const GA_MEASUREMENT_ID = 'G-4W8VHVETKW';
     <meta name="theme-color" content="#f3f5fa" media="(prefers-color-scheme: light)" />
 
     <!-- Google Analytics 4 (gtag.js) -->
-    <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}></script>
     {/* 표준 스니펫 그대로: gtag가 전역이어야 이벤트를 보낼 수 있고, Search Console 확인도 ID 문자열을 찾는다. */}
     <script
       is:inline
@@ -58,17 +57,24 @@ const GA_MEASUREMENT_ID = 'G-4W8VHVETKW';
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-      // 검색어(?q=)는 GA에 보내지 않는다. 광고 기능과 Google signals는 끈다.
+      // 검색어(?q=)는 GA에 보내지 않는다. GA(향상된 측정)는 실제 주소를 읽으므로
+      // gtag.js가 실행되기 전에 주소에서 지우고, 검색창에는 값을 따로 넘긴다.
       var pageUrl = new URL(window.location.href);
-      pageUrl.searchParams.delete('q');
+      if (pageUrl.searchParams.has('q')) {
+        window.__initialQuery = pageUrl.searchParams.get('q');
+        pageUrl.searchParams.delete('q');
+        window.history.replaceState(window.history.state, '', pageUrl.href);
+      }
+      // 광고 기능과 Google signals는 끈다.
       gtag('config', '${GA_MEASUREMENT_ID}', {
-        page_location: pageUrl.href,
         allow_google_signals: false,
         allow_ad_personalization_signals: false,
       });
       `}
     />
     
+    <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}></script>
+
     <!-- SEO Optimization -->
     <title>{title}</title>
     <meta name="description" content={description} />
