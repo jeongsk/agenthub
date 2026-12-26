@@ -176,7 +176,7 @@ const categoryTabs: TabDef[] = CATEGORY_IDS.map((cid) => {
     const category = params.get('category') || storedCategory;
 
     return {
-      query: normalizeQuery(params.get('q') || storedQuery),
+      query: normalizeQuery((window as any).__initialQuery || params.get('q') || storedQuery),
       category: availableCategories.includes(category) ? category : 'all',
     };
   }
