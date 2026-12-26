@@ -1,272 +1,1082 @@
 {
-  "/blog/agent-harness-engineering-survey/": "2026-06-20",
-  "/blog/ai-is-not-a-tool-company-os/": "2026-06-20",
-  "/blog/choosing-mcp-servers/": "2026-06-20",
-  "/blog/hashed-kim-seojun-ai-intention/": "2026-06-20",
-  "/blog/running-ai-tool-directory-with-gitops/": "2026-06-20",
-  "/blog/why-agent-skill-registry-matters/": "2026-06-20",
-  "/tools/12-factor-agents/": "2026-05-31",
-  "/tools/ab-download-manager/": "2026-05-31",
-  "/tools/academic-research-skills/": "2026-05-31",
-  "/tools/agbrowse/": "2026-06-23",
-  "/tools/agency-agents/": "2026-07-08",
-  "/tools/agent-browser/": "2026-05-31",
-  "/tools/agent-governance-toolkit/": "2026-06-01",
-  "/tools/agent-native/": "2026-06-19",
-  "/tools/agent-of-empires/": "2026-07-05",
-  "/tools/agent-reach/": "2026-07-14",
-  "/tools/agent-skills-finder/": "2026-06-02",
-  "/tools/agent-skills/": "2026-06-25",
-  "/tools/agent-toolkit-for-aws/": "2026-06-26",
-  "/tools/agentdir/": "2026-06-27",
-  "/tools/agentgateway/": "2026-07-02",
-  "/tools/agentic-stack/": "2026-06-26",
-  "/tools/agentmemory/": "2026-05-31",
-  "/tools/agents-best-practices/": "2026-06-02",
-  "/tools/agentsview/": "2026-06-18",
-  "/tools/agetor/": "2026-06-02",
-  "/tools/ai-beacon/": "2026-07-05",
-  "/tools/ai-job-search/": "2026-07-10",
-  "/tools/ai-token-monitor/": "2026-07-06",
-  "/tools/akb/": "2026-05-31",
-  "/tools/anthropic-cybersecurity-skills/": "2026-05-31",
-  "/tools/anthropic-skills-pack/": "2026-05-31",
-  "/tools/antigravity-for-claude-code/": "2026-07-14",
-  "/tools/archon/": "2026-06-01",
-  "/tools/auto-company/": "2026-06-03",
-  "/tools/autocontext/": "2026-05-31",
-  "/tools/automa-browser-extension/": "2026-05-31",
-  "/tools/autoskills/": "2026-06-06",
-  "/tools/awesome-codex-skills/": "2026-05-31",
-  "/tools/awesome-codex-subagents/": "2026-05-31",
-  "/tools/awesome-harness-engineering/": "2026-06-27",
-  "/tools/awesome-llm-apps/": "2026-07-10",
-  "/tools/awesome-opensource-ai/": "2026-05-31",
-  "/tools/birdclaw/": "2026-05-31",
-  "/tools/bmad-method/": "2026-06-27",
-  "/tools/brand-to-design-md-skill/": "2026-06-20",
-  "/tools/browseract-skills/": "2026-06-27",
-  "/tools/bumblebee/": "2026-05-31",
-  "/tools/cabinet/": "2026-06-26",
-  "/tools/capsomnia/": "2026-07-15",
-  "/tools/cate/": "2026-06-18",
-  "/tools/cc-haha/": "2026-06-18",
-  "/tools/chatgpt-to-codex/": "2026-07-08",
-  "/tools/chrome-devtools-mcp/": "2026-05-31",
-  "/tools/claude-bughunter/": "2026-05-31",
-  "/tools/claude-code-harness/": "2026-05-31",
-  "/tools/claude-code-security-review/": "2026-05-31",
-  "/tools/claude-code-workflow/": "2026-06-06",
-  "/tools/claude-hud/": "2026-05-31",
-  "/tools/claude-music/": "2026-05-31",
-  "/tools/claude-obsidian/": "2026-05-31",
-  "/tools/claude-plugins-official/": "2026-05-31",
-  "/tools/claude-real-video/": "2026-07-10",
-  "/tools/claude-seo/": "2026-06-03",
-  "/tools/claude-usage/": "2026-07-10",
-  "/tools/cli-anything/": "2026-05-31",
-  "/tools/cliamp/": "2026-05-31",
-  "/tools/cloakbrowser/": "2026-05-31",
-  "/tools/cmus/": "2026-05-31",
-  "/tools/cmux/": "2026-05-31",
-  "/tools/codebase-memory-mcp/": "2026-06-19",
-  "/tools/codebuff/": "2026-07-06",
-  "/tools/codegraph/": "2026-05-31",
-  "/tools/codeisland/": "2026-07-10",
-  "/tools/codewhale/": "2026-05-31",
-  "/tools/codex-dream-skin/": "2026-07-17",
-  "/tools/codex-first-customer-finder/": "2026-07-14",
-  "/tools/codex-kkp/": "2026-07-14",
-  "/tools/codexbar/": "2026-05-31",
-  "/tools/codexmcp/": "2026-05-31",
-  "/tools/codexmonitor/": "2026-05-31",
-  "/tools/compound-engineering-plugin/": "2026-06-01",
-  "/tools/conductor/": "2026-05-31",
-  "/tools/contained/": "2026-07-02",
-  "/tools/context7/": "2026-05-31",
-  "/tools/continue-plugin/": "2026-05-31",
-  "/tools/council-of-high-intelligence/": "2026-07-03",
-  "/tools/cursor-plugins/": "2026-06-01",
-  "/tools/daily-stock-analysis/": "2026-06-25",
-  "/tools/dannymac180-skills/": "2026-06-02",
-  "/tools/davidondrej-skills/": "2026-07-14",
-  "/tools/deadskills/": "2026-07-16",
-  "/tools/deep-agents-code/": "2026-07-03",
-  "/tools/deepseek-reasonix/": "2026-05-31",
-  "/tools/deepteam/": "2026-07-10",
-  "/tools/deepwiki-mcp/": "2026-05-31",
-  "/tools/defending-code-reference-harness/": "2026-06-03",
-  "/tools/desktop-commander/": "2026-07-14",
-  "/tools/dexter/": "2026-05-31",
-  "/tools/dograh/": "2026-06-01",
-  "/tools/ecc/": "2026-05-31",
-  "/tools/emdash/": "2026-07-05",
-  "/tools/emilkowalski-skills/": "2026-07-14",
-  "/tools/exort/": "2026-05-31",
-  "/tools/fff/": "2026-06-08",
-  "/tools/filesystem-mcp-server/": "2026-05-31",
-  "/tools/finceptterminal/": "2026-05-31",
-  "/tools/flue/": "2026-06-19",
-  "/tools/freellmapi/": "2026-06-26",
-  "/tools/gajae-code/": "2026-06-23",
-  "/tools/garden-skills/": "2026-05-31",
-  "/tools/gbrain/": "2026-05-31",
-  "/tools/geo-seo-claude/": "2026-06-02",
-  "/tools/gh-aw/": "2026-07-14",
-  "/tools/gitnexus/": "2026-07-16",
-  "/tools/glm-5/": "2026-06-19",
-  "/tools/gnhf/": "2026-05-31",
-  "/tools/goal-setter/": "2026-06-26",
-  "/tools/google-ai-edge-eloquent/": "2026-06-02",
-  "/tools/goose/": "2026-05-31",
-  "/tools/grill-me/": "2026-05-31",
-  "/tools/gstack/": "2026-05-31",
-  "/tools/handy/": "2026-07-08",
-  "/tools/harness/": "2026-06-01",
-  "/tools/harnesskit/": "2026-07-02",
-  "/tools/headroom/": "2026-06-18",
-  "/tools/health-vietnam/": "2026-12-20",
-  "/tools/hephaestus/": "2026-07-03",
-  "/tools/herdr/": "2026-06-02",
-  "/tools/heretic/": "2026-06-01",
-  "/tools/herm/": "2026-05-31",
-  "/tools/hermes-agent/": "2026-05-31",
-  "/tools/hermes-browser-extension/": "2026-07-08",
-  "/tools/hermes-desktop/": "2026-06-02",
-  "/tools/hermes-webui/": "2026-06-01",
-  "/tools/hermes-workspace/": "2026-05-31",
-  "/tools/hive/": "2026-07-14",
-  "/tools/hop/": "2026-05-31",
-  "/tools/horizon/": "2026-05-31",
-  "/tools/hyperframes/": "2026-07-15",
-  "/tools/im-not-ai/": "2026-07-02",
-  "/tools/immersive-translate-browser-extension/": "2026-05-31",
-  "/tools/impeccable/": "2026-06-08",
-  "/tools/insane-review/": "2026-07-03",
-  "/tools/insane-search/": "2026-05-31",
-  "/tools/jenkins/": "2026-06-18",
-  "/tools/k-skill/": "2026-05-31",
-  "/tools/kaku/": "2026-05-31",
-  "/tools/kami/": "2026-05-31",
-  "/tools/kew/": "2026-05-31",
-  "/tools/keymate/": "2026-05-31",
-  "/tools/kimchi/": "2026-06-18",
-  "/tools/knowledge-work-plugins/": "2026-06-26",
-  "/tools/last30days-skill/": "2026-06-23",
-  "/tools/launch-your-agent/": "2026-06-19",
-  "/tools/learn-quiz/": "2026-06-02",
-  "/tools/libretranslate/": "2026-06-18",
-  "/tools/lightrag/": "2026-05-31",
-  "/tools/linearmouse/": "2026-05-31",
-  "/tools/liteparse/": "2026-06-01",
-  "/tools/loop/": "2026-05-31",
-  "/tools/lossless-cut/": "2026-05-31",
-  "/tools/lstonks/": "2026-07-10",
-  "/tools/maccy/": "2026-05-31",
-  "/tools/magic-hour/": "2026-12-25",
-  "/tools/markitdown/": "2026-06-01",
-  "/tools/matt-pocock-skills/": "2026-06-24",
-  "/tools/mco/": "2026-07-14",
-  "/tools/mempalace/": "2026-06-27",
-  "/tools/meta-harness/": "2026-06-01",
-  "/tools/mimo-code/": "2026-07-05",
-  "/tools/mini-swe-agent/": "2026-07-12",
-  "/tools/mission-control/": "2026-07-05",
-  "/tools/mlxcel/": "2026-05-31",
-  "/tools/modern-web-guidance/": "2026-05-31",
-  "/tools/mole/": "2026-05-31",
-  "/tools/moneyprinterturbo/": "2026-06-01",
-  "/tools/monitorcontrol/": "2026-05-31",
-  "/tools/motion-anything/": "2026-07-10",
-  "/tools/multica/": "2026-05-31",
-  "/tools/music-cli/": "2026-05-31",
-  "/tools/muxa/": "2026-06-02",
-  "/tools/myclaude/": "2026-07-14",
-  "/tools/nanobot/": "2026-07-05",
-  "/tools/nb/": "2026-05-31",
-  "/tools/oai-compatible-copilot/": "2026-06-18",
-  "/tools/obsidian-second-brain/": "2026-06-02",
-  "/tools/octopool/": "2026-07-18",
-  "/tools/odoo/": "2026-05-31",
-  "/tools/odysseus/": "2026-06-02",
-  "/tools/oh-my-agent/": "2026-05-31",
-  "/tools/oh-my-claudecode/": "2026-05-31",
-  "/tools/oh-my-pi/": "2026-05-31",
-  "/tools/omlx/": "2026-05-31",
-  "/tools/open-llm-vtuber/": "2026-06-08",
-  "/tools/open-notebook/": "2026-06-18",
-  "/tools/openai-plugins/": "2026-06-08",
-  "/tools/openalice/": "2026-05-31",
-  "/tools/openclaw/": "2026-05-31",
-  "/tools/opencut/": "2026-06-03",
-  "/tools/openfusion/": "2026-06-24",
-  "/tools/opengame/": "2026-07-02",
-  "/tools/openhands/": "2026-05-31",
-  "/tools/openknowledge/": "2026-07-10",
-  "/tools/openmontage/": "2026-06-25",
-  "/tools/openscreen/": "2026-06-06",
-  "/tools/openspace/": "2026-07-05",
-  "/tools/openspec/": "2026-06-27",
-  "/tools/openstock/": "2026-05-31",
-  "/tools/openwiki/": "2026-07-03",
-  "/tools/oracle/": "2026-07-06",
-  "/tools/orca/": "2026-06-26",
-  "/tools/orkas/": "2026-12-15",
-  "/tools/osaurus/": "2026-06-26",
-  "/tools/otty/": "2026-07-02",
-  "/tools/ouroboros/": "2026-05-31",
-  "/tools/pake/": "2026-05-31",
-  "/tools/palmier-pro/": "2026-06-19",
-  "/tools/penpot/": "2026-06-27",
-  "/tools/pi-subagents/": "2026-06-01",
-  "/tools/pilotdeck/": "2026-06-02",
-  "/tools/pipecat/": "2026-05-31",
-  "/tools/pm-skills/": "2026-06-18",
-  "/tools/ponytail/": "2026-07-05",
-  "/tools/port-killer/": "2026-05-31",
-  "/tools/presenton/": "2026-05-31",
-  "/tools/rag-anything/": "2026-05-31",
-  "/tools/react-doctor/": "2026-05-31",
-  "/tools/recordly/": "2026-06-06",
-  "/tools/repository-harness/": "2026-06-06",
-  "/tools/reverse-skill/": "2026-06-25",
-  "/tools/roach-pi/": "2026-06-06",
-  "/tools/rowboat/": "2026-05-31",
-  "/tools/ruview/": "2026-05-31",
-  "/tools/satgat/": "2026-06-03",
-  "/tools/scrapling/": "2026-05-31",
-  "/tools/security-guidance/": "2026-06-06",
-  "/tools/skillhub/": "2026-07-03",
-  "/tools/skills-manager/": "2026-07-05",
-  "/tools/skillspector/": "2026-06-18",
-  "/tools/slides-grab/": "2026-05-31",
-  "/tools/sovereign-skills/": "2026-06-27",
-  "/tools/stop-slop/": "2026-06-01",
-  "/tools/supermemory/": "2026-06-01",
-  "/tools/superpowers/": "2026-06-19",
-  "/tools/superset/": "2026-07-02",
-  "/tools/supertonic/": "2026-05-31",
-  "/tools/surfingkeys-browser-extension/": "2026-05-31",
-  "/tools/sx/": "2026-05-31",
-  "/tools/taste-skill/": "2026-06-26",
-  "/tools/teamclaude/": "2026-07-10",
-  "/tools/trellis/": "2026-06-20",
-  "/tools/trendradar/": "2026-05-31",
-  "/tools/trivy/": "2026-06-08",
-  "/tools/ultracat/": "2026-05-31",
-  "/tools/understand-anything/": "2026-05-31",
-  "/tools/unpeel/": "2026-06-27",
-  "/tools/ux-ui-agent-skills/": "2026-06-25",
-  "/tools/vibe-kanban/": "2026-07-05",
-  "/tools/vibe-trading/": "2026-05-31",
-  "/tools/videoeditor/": "2026-05-31",
-  "/tools/vimax/": "2026-05-31",
-  "/tools/voxcpm/": "2026-06-02",
-  "/tools/waza/": "2026-05-31",
-  "/tools/web-search-skill/": "2026-05-31",
-  "/tools/webwright/": "2026-05-31",
-  "/tools/worldmonitor/": "2026-06-19",
-  "/tools/yao-meta-skill/": "2026-06-19",
-  "/tools/yt-dlp/": "2026-05-31",
-  "/tools/zcode/": "2026-06-18"
+  "/blog/agent-harness-engineering-survey/": [
+    "2026-06-20",
+    "d7e8cd6d0915"
+  ],
+  "/blog/ai-is-not-a-tool-company-os/": [
+    "2026-06-20",
+    "927e7c66251f"
+  ],
+  "/blog/choosing-mcp-servers/": [
+    "2026-06-20",
+    "59f9732fcdd4"
+  ],
+  "/blog/hashed-kim-seojun-ai-intention/": [
+    "2026-06-20",
+    "f21a533e5048"
+  ],
+  "/blog/running-ai-tool-directory-with-gitops/": [
+    "2026-06-20",
+    "8ec317f53589"
+  ],
+  "/blog/why-agent-skill-registry-matters/": [
+    "2026-06-20",
+    "882c678e6b6d"
+  ],
+  "/tools/12-factor-agents/": [
+    "2026-05-31",
+    "e091a9f292bb"
+  ],
+  "/tools/ab-download-manager/": [
+    "2026-05-31",
+    "b7bda4af6591"
+  ],
+  "/tools/academic-research-skills/": [
+    "2026-05-31",
+    "72c75c04ec77"
+  ],
+  "/tools/agbrowse/": [
+    "2026-06-23",
+    "7bf9b6bb03d0"
+  ],
+  "/tools/agency-agents/": [
+    "2026-07-08",
+    "a5979121cdb2"
+  ],
+  "/tools/agent-browser/": [
+    "2026-05-31",
+    "311e51cf2573"
+  ],
+  "/tools/agent-governance-toolkit/": [
+    "2026-06-01",
+    "ea792de00f96"
+  ],
+  "/tools/agent-native/": [
+    "2026-06-19",
+    "383728bed537"
+  ],
+  "/tools/agent-of-empires/": [
+    "2026-07-05",
+    "7a1ba9159d9c"
+  ],
+  "/tools/agent-reach/": [
+    "2026-07-14",
+    "215c6ef09f60"
+  ],
+  "/tools/agent-skills-finder/": [
+    "2026-06-02",
+    "8efba97aee60"
+  ],
+  "/tools/agent-skills/": [
+    "2026-06-25",
+    "c728038e7b9b"
+  ],
+  "/tools/agent-toolkit-for-aws/": [
+    "2026-06-26",
+    "9ba682c03cf5"
+  ],
+  "/tools/agentdir/": [
+    "2026-06-27",
+    "4459be87239e"
+  ],
+  "/tools/agentgateway/": [
+    "2026-07-02",
+    "d2644e34a05c"
+  ],
+  "/tools/agentic-stack/": [
+    "2026-06-26",
+    "7a1a6d4dbabe"
+  ],
+  "/tools/agentmemory/": [
+    "2026-05-31",
+    "94ae05701ef5"
+  ],
+  "/tools/agents-best-practices/": [
+    "2026-06-02",
+    "5b07e100442c"
+  ],
+  "/tools/agentsview/": [
+    "2026-06-18",
+    "582a5bfea823"
+  ],
+  "/tools/agetor/": [
+    "2026-06-02",
+    "30eda3f130ff"
+  ],
+  "/tools/ai-beacon/": [
+    "2026-07-05",
+    "6eaae64c37ad"
+  ],
+  "/tools/ai-job-search/": [
+    "2026-07-10",
+    "002b7243d2cd"
+  ],
+  "/tools/ai-token-monitor/": [
+    "2026-07-06",
+    "e2fd27f82242"
+  ],
+  "/tools/akb/": [
+    "2026-05-31",
+    "18b30f9a0e42"
+  ],
+  "/tools/anthropic-cybersecurity-skills/": [
+    "2026-05-31",
+    "2d4a2b77ce81"
+  ],
+  "/tools/anthropic-skills-pack/": [
+    "2026-05-31",
+    "cc3515ca73b1"
+  ],
+  "/tools/antigravity-for-claude-code/": [
+    "2026-07-14",
+    "74fb3cb277b5"
+  ],
+  "/tools/archon/": [
+    "2026-06-01",
+    "f166930ab700"
+  ],
+  "/tools/auto-company/": [
+    "2026-06-03",
+    "0a63c503b56e"
+  ],
+  "/tools/autocontext/": [
+    "2026-05-31",
+    "69b9e213a915"
+  ],
+  "/tools/automa-browser-extension/": [
+    "2026-05-31",
+    "7ce4c93390b3"
+  ],
+  "/tools/autoskills/": [
+    "2026-06-06",
+    "9e239bb508af"
+  ],
+  "/tools/awesome-codex-skills/": [
+    "2026-05-31",
+    "5c6120b93527"
+  ],
+  "/tools/awesome-codex-subagents/": [
+    "2026-05-31",
+    "99f514ba575c"
+  ],
+  "/tools/awesome-harness-engineering/": [
+    "2026-06-27",
+    "df69129b4cb8"
+  ],
+  "/tools/awesome-llm-apps/": [
+    "2026-07-10",
+    "2d7e18c2d8b4"
+  ],
+  "/tools/awesome-opensource-ai/": [
+    "2026-05-31",
+    "42e5180cdd27"
+  ],
+  "/tools/birdclaw/": [
+    "2026-05-31",
+    "6a1065b42e40"
+  ],
+  "/tools/bmad-method/": [
+    "2026-06-27",
+    "432663e8ab5d"
+  ],
+  "/tools/brand-to-design-md-skill/": [
+    "2026-06-20",
+    "2750213e4772"
+  ],
+  "/tools/browseract-skills/": [
+    "2026-06-27",
+    "4eb8b73fc717"
+  ],
+  "/tools/bumblebee/": [
+    "2026-05-31",
+    "293917883055"
+  ],
+  "/tools/cabinet/": [
+    "2026-06-26",
+    "498d15050627"
+  ],
+  "/tools/capsomnia/": [
+    "2026-07-15",
+    "c174973b234c"
+  ],
+  "/tools/cate/": [
+    "2026-06-18",
+    "021541917c55"
+  ],
+  "/tools/cc-haha/": [
+    "2026-06-18",
+    "3e3f861cb8a6"
+  ],
+  "/tools/chatgpt-to-codex/": [
+    "2026-07-08",
+    "478f5210a3eb"
+  ],
+  "/tools/chrome-devtools-mcp/": [
+    "2026-05-31",
+    "a89b7bbe711b"
+  ],
+  "/tools/claude-bughunter/": [
+    "2026-05-31",
+    "a2a79e234a03"
+  ],
+  "/tools/claude-code-harness/": [
+    "2026-05-31",
+    "97ba9b3e67c1"
+  ],
+  "/tools/claude-code-security-review/": [
+    "2026-05-31",
+    "621a3129a10e"
+  ],
+  "/tools/claude-code-workflow/": [
+    "2026-06-06",
+    "a593b3c5b860"
+  ],
+  "/tools/claude-hud/": [
+    "2026-05-31",
+    "61209ce3227d"
+  ],
+  "/tools/claude-music/": [
+    "2026-05-31",
+    "95920e0473cd"
+  ],
+  "/tools/claude-obsidian/": [
+    "2026-05-31",
+    "b91ad18c1dba"
+  ],
+  "/tools/claude-plugins-official/": [
+    "2026-05-31",
+    "9b2b792a4ffa"
+  ],
+  "/tools/claude-real-video/": [
+    "2026-07-10",
+    "67d71a46898c"
+  ],
+  "/tools/claude-seo/": [
+    "2026-06-03",
+    "f5999fba45eb"
+  ],
+  "/tools/claude-usage/": [
+    "2026-07-10",
+    "d73b6761ad48"
+  ],
+  "/tools/cli-anything/": [
+    "2026-05-31",
+    "8e7f37d9803c"
+  ],
+  "/tools/cliamp/": [
+    "2026-05-31",
+    "7df1f16f4876"
+  ],
+  "/tools/cloakbrowser/": [
+    "2026-05-31",
+    "6f0c268d6750"
+  ],
+  "/tools/cmus/": [
+    "2026-05-31",
+    "2c7d0ab8b77a"
+  ],
+  "/tools/cmux/": [
+    "2026-05-31",
+    "74bd27bf583a"
+  ],
+  "/tools/codebase-memory-mcp/": [
+    "2026-06-19",
+    "c8b162ee1a8e"
+  ],
+  "/tools/codebuff/": [
+    "2026-07-06",
+    "7b9e878dac7b"
+  ],
+  "/tools/codegraph/": [
+    "2026-05-31",
+    "08538343c61e"
+  ],
+  "/tools/codeisland/": [
+    "2026-07-10",
+    "613acdaf7800"
+  ],
+  "/tools/codewhale/": [
+    "2026-05-31",
+    "ea2a9283d05c"
+  ],
+  "/tools/codex-dream-skin/": [
+    "2026-07-17",
+    "00e82e661918"
+  ],
+  "/tools/codex-first-customer-finder/": [
+    "2026-07-14",
+    "72947ad4e40f"
+  ],
+  "/tools/codex-kkp/": [
+    "2026-07-14",
+    "5694f067fa09"
+  ],
+  "/tools/codexbar/": [
+    "2026-05-31",
+    "70830f0ded5c"
+  ],
+  "/tools/codexmcp/": [
+    "2026-05-31",
+    "ef0f55d81e23"
+  ],
+  "/tools/codexmonitor/": [
+    "2026-05-31",
+    "209ca8421c1b"
+  ],
+  "/tools/compound-engineering-plugin/": [
+    "2026-06-01",
+    "6ac2b068f9c4"
+  ],
+  "/tools/conductor/": [
+    "2026-05-31",
+    "fbecbb4cb062"
+  ],
+  "/tools/contained/": [
+    "2026-07-02",
+    "2b3e69bfb495"
+  ],
+  "/tools/context7/": [
+    "2026-05-31",
+    "ff145d014e66"
+  ],
+  "/tools/continue-plugin/": [
+    "2026-05-31",
+    "083bc7e238c9"
+  ],
+  "/tools/council-of-high-intelligence/": [
+    "2026-07-03",
+    "065b10367728"
+  ],
+  "/tools/cursor-plugins/": [
+    "2026-06-01",
+    "6e541570bc53"
+  ],
+  "/tools/daily-stock-analysis/": [
+    "2026-06-25",
+    "4da283fa9d81"
+  ],
+  "/tools/dannymac180-skills/": [
+    "2026-06-02",
+    "9ea8e544bc91"
+  ],
+  "/tools/davidondrej-skills/": [
+    "2026-07-14",
+    "ad5249406df0"
+  ],
+  "/tools/deadskills/": [
+    "2026-07-16",
+    "eac206f20c50"
+  ],
+  "/tools/deep-agents-code/": [
+    "2026-07-03",
+    "b072b6dcdaeb"
+  ],
+  "/tools/deepseek-reasonix/": [
+    "2026-05-31",
+    "926a1706cfe8"
+  ],
+  "/tools/deepteam/": [
+    "2026-07-10",
+    "f24b03261ae2"
+  ],
+  "/tools/deepwiki-mcp/": [
+    "2026-05-31",
+    "b73d7bb7cc50"
+  ],
+  "/tools/defending-code-reference-harness/": [
+    "2026-06-03",
+    "054499eadcb6"
+  ],
+  "/tools/desktop-commander/": [
+    "2026-07-14",
+    "6af82569a360"
+  ],
+  "/tools/dexter/": [
+    "2026-05-31",
+    "7ae72bfaa94e"
+  ],
+  "/tools/dograh/": [
+    "2026-06-01",
+    "3f95bd04a930"
+  ],
+  "/tools/ecc/": [
+    "2026-05-31",
+    "be5e0b327257"
+  ],
+  "/tools/emdash/": [
+    "2026-07-05",
+    "b98a76c8d38c"
+  ],
+  "/tools/emilkowalski-skills/": [
+    "2026-07-14",
+    "3cec036acdc7"
+  ],
+  "/tools/exort/": [
+    "2026-05-31",
+    "9cc0a6d49e6b"
+  ],
+  "/tools/fff/": [
+    "2026-06-08",
+    "95afa0a3c3b2"
+  ],
+  "/tools/filesystem-mcp-server/": [
+    "2026-05-31",
+    "08f6f9b7ab59"
+  ],
+  "/tools/finceptterminal/": [
+    "2026-05-31",
+    "71df77b52207"
+  ],
+  "/tools/flue/": [
+    "2026-06-19",
+    "870d26bfbcae"
+  ],
+  "/tools/freellmapi/": [
+    "2026-06-26",
+    "2b926a77f329"
+  ],
+  "/tools/gajae-code/": [
+    "2026-06-23",
+    "4188425abb9f"
+  ],
+  "/tools/garden-skills/": [
+    "2026-05-31",
+    "0d9b3b9cc053"
+  ],
+  "/tools/gbrain/": [
+    "2026-05-31",
+    "8e65ddb85871"
+  ],
+  "/tools/geo-seo-claude/": [
+    "2026-06-02",
+    "73055d8c8db5"
+  ],
+  "/tools/gh-aw/": [
+    "2026-07-14",
+    "99854dad2249"
+  ],
+  "/tools/gitnexus/": [
+    "2026-07-16",
+    "c9ca6eb0767e"
+  ],
+  "/tools/glm-5/": [
+    "2026-06-19",
+    "637cb48f7b11"
+  ],
+  "/tools/gnhf/": [
+    "2026-05-31",
+    "7e38c415bfff"
+  ],
+  "/tools/goal-setter/": [
+    "2026-06-26",
+    "5e0cfa038042"
+  ],
+  "/tools/google-ai-edge-eloquent/": [
+    "2026-06-02",
+    "909faa67fb7b"
+  ],
+  "/tools/goose/": [
+    "2026-05-31",
+    "4b6246f2f6fa"
+  ],
+  "/tools/grill-me/": [
+    "2026-05-31",
+    "ae24ff32fa9b"
+  ],
+  "/tools/gstack/": [
+    "2026-05-31",
+    "36356e500727"
+  ],
+  "/tools/handy/": [
+    "2026-07-08",
+    "7933d0603159"
+  ],
+  "/tools/harness/": [
+    "2026-06-01",
+    "c22178015881"
+  ],
+  "/tools/harnesskit/": [
+    "2026-07-02",
+    "50e59b5dd14d"
+  ],
+  "/tools/headroom/": [
+    "2026-06-18",
+    "c5b1030f91f5"
+  ],
+  "/tools/health-vietnam/": [
+    "2026-12-20",
+    "ff17ee80cdc1"
+  ],
+  "/tools/hephaestus/": [
+    "2026-07-03",
+    "3576eb794ecf"
+  ],
+  "/tools/herdr/": [
+    "2026-06-02",
+    "a0ca5027aa20"
+  ],
+  "/tools/heretic/": [
+    "2026-06-01",
+    "12ca0a6af701"
+  ],
+  "/tools/herm/": [
+    "2026-05-31",
+    "5c57b0404bab"
+  ],
+  "/tools/hermes-agent/": [
+    "2026-05-31",
+    "a0e03027357d"
+  ],
+  "/tools/hermes-browser-extension/": [
+    "2026-07-08",
+    "495b71252201"
+  ],
+  "/tools/hermes-desktop/": [
+    "2026-06-02",
+    "4f63e8ed9837"
+  ],
+  "/tools/hermes-webui/": [
+    "2026-06-01",
+    "c466e4afd34a"
+  ],
+  "/tools/hermes-workspace/": [
+    "2026-05-31",
+    "6a1895e1a076"
+  ],
+  "/tools/hive/": [
+    "2026-07-14",
+    "e04d13fa36ef"
+  ],
+  "/tools/hop/": [
+    "2026-05-31",
+    "03f3b971c93a"
+  ],
+  "/tools/horizon/": [
+    "2026-05-31",
+    "902db4c37e18"
+  ],
+  "/tools/hyperframes/": [
+    "2026-07-15",
+    "1a4ea2d87836"
+  ],
+  "/tools/im-not-ai/": [
+    "2026-07-02",
+    "cdab0037b6f8"
+  ],
+  "/tools/immersive-translate-browser-extension/": [
+    "2026-05-31",
+    "757450b0999e"
+  ],
+  "/tools/impeccable/": [
+    "2026-06-08",
+    "4a231cd4daf9"
+  ],
+  "/tools/insane-review/": [
+    "2026-07-03",
+    "71f08b61fed7"
+  ],
+  "/tools/insane-search/": [
+    "2026-05-31",
+    "2355166e03cb"
+  ],
+  "/tools/jenkins/": [
+    "2026-06-18",
+    "05b5726d2275"
+  ],
+  "/tools/k-skill/": [
+    "2026-05-31",
+    "d3b9ff8ebf9f"
+  ],
+  "/tools/kaku/": [
+    "2026-05-31",
+    "d4ba9a0f839b"
+  ],
+  "/tools/kami/": [
+    "2026-05-31",
+    "62d0ddc5094e"
+  ],
+  "/tools/kew/": [
+    "2026-05-31",
+    "77e14e58ec82"
+  ],
+  "/tools/keymate/": [
+    "2026-05-31",
+    "95d2b7a3859c"
+  ],
+  "/tools/kimchi/": [
+    "2026-06-18",
+    "5c2fcb1d0d4a"
+  ],
+  "/tools/knowledge-work-plugins/": [
+    "2026-06-26",
+    "81164a181808"
+  ],
+  "/tools/last30days-skill/": [
+    "2026-06-23",
+    "5e4a4b1ecdeb"
+  ],
+  "/tools/launch-your-agent/": [
+    "2026-06-19",
+    "f0db332475fe"
+  ],
+  "/tools/learn-quiz/": [
+    "2026-06-02",
+    "65ec3cd131a2"
+  ],
+  "/tools/libretranslate/": [
+    "2026-06-18",
+    "8b05af72e6ad"
+  ],
+  "/tools/lightrag/": [
+    "2026-05-31",
+    "3555fbc16c72"
+  ],
+  "/tools/linearmouse/": [
+    "2026-05-31",
+    "96dee1210403"
+  ],
+  "/tools/liteparse/": [
+    "2026-06-01",
+    "e5031c3cdda8"
+  ],
+  "/tools/loop/": [
+    "2026-05-31",
+    "62cf1c90a783"
+  ],
+  "/tools/lossless-cut/": [
+    "2026-05-31",
+    "276fee348749"
+  ],
+  "/tools/lstonks/": [
+    "2026-07-10",
+    "069a7655cde7"
+  ],
+  "/tools/maccy/": [
+    "2026-05-31",
+    "fb5622c79362"
+  ],
+  "/tools/magic-hour/": [
+    "2026-12-25",
+    "427a28395352"
+  ],
+  "/tools/markitdown/": [
+    "2026-06-01",
+    "7f754eb002ab"
+  ],
+  "/tools/matt-pocock-skills/": [
+    "2026-06-24",
+    "289362f9d40d"
+  ],
+  "/tools/mco/": [
+    "2026-07-14",
+    "3cfe0fab7259"
+  ],
+  "/tools/mempalace/": [
+    "2026-06-27",
+    "bbe54be43697"
+  ],
+  "/tools/meta-harness/": [
+    "2026-06-01",
+    "0551c3f671be"
+  ],
+  "/tools/mimo-code/": [
+    "2026-07-05",
+    "b9797c88b4d3"
+  ],
+  "/tools/mini-swe-agent/": [
+    "2026-07-12",
+    "fee73d6e3c95"
+  ],
+  "/tools/mission-control/": [
+    "2026-07-05",
+    "5e6ecfafcc62"
+  ],
+  "/tools/mlxcel/": [
+    "2026-05-31",
+    "8d5d75f54347"
+  ],
+  "/tools/modern-web-guidance/": [
+    "2026-05-31",
+    "b705195d2412"
+  ],
+  "/tools/mole/": [
+    "2026-05-31",
+    "c71f09414ce0"
+  ],
+  "/tools/moneyprinterturbo/": [
+    "2026-06-01",
+    "d205371e557a"
+  ],
+  "/tools/monitorcontrol/": [
+    "2026-05-31",
+    "774827329bf7"
+  ],
+  "/tools/motion-anything/": [
+    "2026-07-10",
+    "bb0421af7466"
+  ],
+  "/tools/multica/": [
+    "2026-05-31",
+    "955669884d66"
+  ],
+  "/tools/music-cli/": [
+    "2026-05-31",
+    "91576ee1cd4c"
+  ],
+  "/tools/muxa/": [
+    "2026-06-02",
+    "017fa1d96e3b"
+  ],
+  "/tools/myclaude/": [
+    "2026-07-14",
+    "37539a61f1fb"
+  ],
+  "/tools/nanobot/": [
+    "2026-07-05",
+    "a69861a4c13a"
+  ],
+  "/tools/nb/": [
+    "2026-05-31",
+    "30ba10944e8f"
+  ],
+  "/tools/oai-compatible-copilot/": [
+    "2026-06-18",
+    "e77e6bc49200"
+  ],
+  "/tools/obsidian-second-brain/": [
+    "2026-06-02",
+    "3ded2292524e"
+  ],
+  "/tools/octopool/": [
+    "2026-07-18",
+    "631400f49df9"
+  ],
+  "/tools/odoo/": [
+    "2026-05-31",
+    "6853e3ad8b46"
+  ],
+  "/tools/odysseus/": [
+    "2026-06-02",
+    "1817f6eab7d2"
+  ],
+  "/tools/oh-my-agent/": [
+    "2026-05-31",
+    "af9ed85704a7"
+  ],
+  "/tools/oh-my-claudecode/": [
+    "2026-05-31",
+    "b102b676aff8"
+  ],
+  "/tools/oh-my-pi/": [
+    "2026-05-31",
+    "ffd156d5c837"
+  ],
+  "/tools/omlx/": [
+    "2026-05-31",
+    "820b97d66f24"
+  ],
+  "/tools/open-llm-vtuber/": [
+    "2026-06-08",
+    "9e7b9df73d61"
+  ],
+  "/tools/open-notebook/": [
+    "2026-06-18",
+    "380e4a17166c"
+  ],
+  "/tools/openai-plugins/": [
+    "2026-06-08",
+    "235c3d4cde7d"
+  ],
+  "/tools/openalice/": [
+    "2026-05-31",
+    "4d4e89ec2708"
+  ],
+  "/tools/openclaw/": [
+    "2026-05-31",
+    "f9c7f7afa1cb"
+  ],
+  "/tools/opencut/": [
+    "2026-06-03",
+    "543b9fbdc0c6"
+  ],
+  "/tools/openfusion/": [
+    "2026-06-24",
+    "d71806e3accf"
+  ],
+  "/tools/opengame/": [
+    "2026-07-02",
+    "08a4c850da6a"
+  ],
+  "/tools/openhands/": [
+    "2026-05-31",
+    "e5d5d8ed4f7b"
+  ],
+  "/tools/openknowledge/": [
+    "2026-07-10",
+    "bbb3c11a9d22"
+  ],
+  "/tools/openmontage/": [
+    "2026-06-25",
+    "a8d1c9232663"
+  ],
+  "/tools/openscreen/": [
+    "2026-06-06",
+    "3be70b727eee"
+  ],
+  "/tools/openspace/": [
+    "2026-07-05",
+    "bb56d6e636c1"
+  ],
+  "/tools/openspec/": [
+    "2026-06-27",
+    "250b00c0ae34"
+  ],
+  "/tools/openstock/": [
+    "2026-05-31",
+    "344922370652"
+  ],
+  "/tools/openwiki/": [
+    "2026-07-03",
+    "85b3d065d5ec"
+  ],
+  "/tools/oracle/": [
+    "2026-07-06",
+    "2995cc653cd1"
+  ],
+  "/tools/orca/": [
+    "2026-06-26",
+    "09b32d105e0d"
+  ],
+  "/tools/orkas/": [
+    "2026-12-15",
+    "a7b49b938535"
+  ],
+  "/tools/osaurus/": [
+    "2026-06-26",
+    "7a7dadead191"
+  ],
+  "/tools/otty/": [
+    "2026-07-02",
+    "aeda168f4cb1"
+  ],
+  "/tools/ouroboros/": [
+    "2026-05-31",
+    "0afb4d8a73ba"
+  ],
+  "/tools/pake/": [
+    "2026-05-31",
+    "5d2c341b862f"
+  ],
+  "/tools/palmier-pro/": [
+    "2026-06-19",
+    "5e1ba3deac5a"
+  ],
+  "/tools/penpot/": [
+    "2026-06-27",
+    "168e53ff0590"
+  ],
+  "/tools/pi-subagents/": [
+    "2026-06-01",
+    "26b6f5692be0"
+  ],
+  "/tools/pilotdeck/": [
+    "2026-06-02",
+    "31f5c17715b0"
+  ],
+  "/tools/pipecat/": [
+    "2026-05-31",
+    "6fa2f8c2c792"
+  ],
+  "/tools/pm-skills/": [
+    "2026-06-18",
+    "a7fc9aa1e13b"
+  ],
+  "/tools/ponytail/": [
+    "2026-07-05",
+    "60f352cfdaae"
+  ],
+  "/tools/port-killer/": [
+    "2026-05-31",
+    "8f4f277a128d"
+  ],
+  "/tools/presenton/": [
+    "2026-05-31",
+    "ff044032ec96"
+  ],
+  "/tools/rag-anything/": [
+    "2026-05-31",
+    "c6d6afbcab98"
+  ],
+  "/tools/react-doctor/": [
+    "2026-05-31",
+    "031d4ad8bc21"
+  ],
+  "/tools/recordly/": [
+    "2026-06-06",
+    "5b5aecb064ac"
+  ],
+  "/tools/repository-harness/": [
+    "2026-06-06",
+    "ffcaeccf1715"
+  ],
+  "/tools/reverse-skill/": [
+    "2026-06-25",
+    "fb9e8d25aac6"
+  ],
+  "/tools/roach-pi/": [
+    "2026-06-06",
+    "88ccb872daf3"
+  ],
+  "/tools/rowboat/": [
+    "2026-05-31",
+    "b33678bfc9c1"
+  ],
+  "/tools/ruview/": [
+    "2026-05-31",
+    "a15a65feaead"
+  ],
+  "/tools/satgat/": [
+    "2026-06-03",
+    "af0879b8cdc7"
+  ],
+  "/tools/scrapling/": [
+    "2026-05-31",
+    "720ebe55fcba"
+  ],
+  "/tools/security-guidance/": [
+    "2026-06-06",
+    "488e08b1002e"
+  ],
+  "/tools/skillhub/": [
+    "2026-07-03",
+    "c2e5427fbb0b"
+  ],
+  "/tools/skills-manager/": [
+    "2026-07-05",
+    "f2a889e33ccd"
+  ],
+  "/tools/skillspector/": [
+    "2026-06-18",
+    "1657f4af7d7c"
+  ],
+  "/tools/slides-grab/": [
+    "2026-05-31",
+    "548deed5532a"
+  ],
+  "/tools/sovereign-skills/": [
+    "2026-06-27",
+    "115bce7f6938"
+  ],
+  "/tools/stop-slop/": [
+    "2026-06-01",
+    "ad665ca442b3"
+  ],
+  "/tools/supermemory/": [
+    "2026-06-01",
+    "249aff99062d"
+  ],
+  "/tools/superpowers/": [
+    "2026-06-19",
+    "68f0de3ee215"
+  ],
+  "/tools/superset/": [
+    "2026-07-02",
+    "ac8952e39be4"
+  ],
+  "/tools/supertonic/": [
+    "2026-05-31",
+    "8713646e9f96"
+  ],
+  "/tools/surfingkeys-browser-extension/": [
+    "2026-05-31",
+    "7d1e7ce6857f"
+  ],
+  "/tools/sx/": [
+    "2026-05-31",
+    "a84ada3e2501"
+  ],
+  "/tools/taste-skill/": [
+    "2026-06-26",
+    "d665b632e668"
+  ],
+  "/tools/teamclaude/": [
+    "2026-07-10",
+    "94bc6cb788cd"
+  ],
+  "/tools/trellis/": [
+    "2026-06-20",
+    "f0e25642ca7c"
+  ],
+  "/tools/trendradar/": [
+    "2026-05-31",
+    "da551c233988"
+  ],
+  "/tools/trivy/": [
+    "2026-06-08",
+    "a739118f01a2"
+  ],
+  "/tools/ultracat/": [
+    "2026-05-31",
+    "ac74ea85ea2f"
+  ],
+  "/tools/understand-anything/": [
+    "2026-05-31",
+    "03e0811900a4"
+  ],
+  "/tools/unpeel/": [
+    "2026-06-27",
+    "e537b5f8f689"
+  ],
+  "/tools/ux-ui-agent-skills/": [
+    "2026-06-25",
+    "a3a7563d7175"
+  ],
+  "/tools/vibe-kanban/": [
+    "2026-07-05",
+    "7c4069bc3b31"
+  ],
+  "/tools/vibe-trading/": [
+    "2026-05-31",
+    "f56199f2a945"
+  ],
+  "/tools/videoeditor/": [
+    "2026-05-31",
+    "9e9bf849ae47"
+  ],
+  "/tools/vimax/": [
+    "2026-05-31",
+    "b16869940620"
+  ],
+  "/tools/voxcpm/": [
+    "2026-06-02",
+    "3bc27d96c2b1"
+  ],
+  "/tools/waza/": [
+    "2026-05-31",
+    "e55247e7dae6"
+  ],
+  "/tools/web-search-skill/": [
+    "2026-05-31",
+    "1c121411b83e"
+  ],
+  "/tools/webwright/": [
+    "2026-05-31",
+    "842ece5dd72a"
+  ],
+  "/tools/worldmonitor/": [
+    "2026-06-19",
+    "2e3efac9fd59"
+  ],
+  "/tools/yao-meta-skill/": [
+    "2026-06-19",
+    "55e88c6f65ba"
+  ],
+  "/tools/yt-dlp/": [
+    "2026-05-31",
+    "d57ce169ef60"
+  ],
+  "/tools/zcode/": [
+    "2026-06-18",
+    "7ceda51f6cdb"
+  ]
 }

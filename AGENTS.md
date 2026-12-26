@@ -113,7 +113,7 @@ featured: false        # optional, default false
 | `npm run preview` | 빌드된 사이트 미리보기 |
 | `npm run validate:content` | `src/content/tools/*.md` frontmatter 검증 |
 | `npm run update:stars` | `src/data/stars.json` 갱신 (`GITHUB_TOKEN` 환경변수 필요) |
-| `npm run update:lastmod` | `src/data/lastmod.json`(sitemap 수정일) 갱신 — 전체 git 이력 필요, `update-stars` 워크플로가 실행 |
+| `npm run update:lastmod` | `src/data/lastmod.json`(sitemap 수정일) 갱신 — 전체 git 이력 필요, `update-stars` 워크플로가 실행. 원본 해시가 다른 글은 sitemap에서 lastmod가 빠진다 |
 | `npm run astro` | Astro CLI 직접 실행 |
 
 ## 디자인 시스템 규칙
