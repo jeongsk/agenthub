@@ -7,6 +7,10 @@ on:
     # 매일 18:00 UTC (한국시간 03:00). cron 은 UTC 기준이며 부하 시 지연될 수 있음.
     - cron: '0 18 * * *'
   workflow_dispatch: {} # 수동 실행 허용
+  # 콘텐츠가 바뀌면 sitemap 의 lastmod 도 바로 갱신한다.
+  push:
+    branches: [main]
+    paths: ['src/content/**']
 
 # 기본 GITHUB_TOKEN 으로 fetch(공개 stargazerCount) + 커밋 push 모두 처리. 추가 시크릿 불필요.
 permissions:
@@ -22,6 +26,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0 # lastmod 계산에 전체 이력이 필요하다
 
       - uses: actions/setup-node@v5
         with:
@@ -32,14 +38,17 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: npm run update:stars
 
+      - name: Update sitemap lastmod
+        run: npm run update:lastmod
+
       - name: Commit if changed
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          if git diff --quiet -- src/data/stars.json; then
+          if git diff --quiet -- src/data/stars.json src/data/lastmod.json; then
             echo "변경 없음 — 커밋 skip"
           else
-            git add src/data/stars.json
+            git add src/data/stars.json src/data/lastmod.json
             git commit -m 'chore: update github stars'
             git push
           fi

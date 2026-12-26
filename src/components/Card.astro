@@ -1,6 +1,5 @@
 ---
 import * as Icons from '@lucide/astro';
-import { ArrowUpRight, Star } from '@lucide/astro';
 import { formatStarCount } from '../lib/github';
 import { CATEGORIES, categoryLabel, categoryColor, categoryBg, type CategoryId } from '../lib/registry';
 import { tagToSlug, canonicalizeTag } from '../lib/tags';
@@ -21,7 +20,8 @@ interface Props {
 const { title, description, category, tags, author, compatibleAgents, icon, slug, stars, featured } = Astro.props;
 
 // Dynamically select Lucide icon component based on string input
-const IconComponent = (Icons as any)[icon] || Icons.Terminal;
+// 그림은 CardIcons.astro의 <symbol>을 참조한다(카드마다 SVG를 되풀이하지 않는다).
+const iconName = (Icons as any)[icon] ? icon : 'Terminal';
 
 const cfg = CATEGORIES[category];
 const pointColor = cfg?.color ?? 'rgb(var(--cat-cli-utility))';
@@ -36,7 +36,7 @@ const visibleTags = [...new Set(tags.map(canonicalizeTag).filter(Boolean))];
   <a href={`/tools/${slug}`} class="card-link" aria-label={`View details for ${title}`}>
     <div class="card-header">
       <div class="card-icon-wrapper" style={`color: ${pointColor}; background: ${pointBg}; border-color: ${pointBorder};`}>
-        <IconComponent size={22} />
+        <svg width="22" height="22" aria-hidden="true"><use href={`#i-${iconName}`} /></svg>
       </div>
       <div class="header-badges">
         {featured && <span class="featured-pill">추천</span>}
@@ -44,7 +44,7 @@ const visibleTags = [...new Set(tags.map(canonicalizeTag).filter(Boolean))];
           {categoryLabel(category)}
         </span>
         <span class="stars-pill" title="GitHub stars">
-          <Star size={14} />
+          <svg width="14" height="14" aria-hidden="true"><use href="#i-Star" /></svg>
           <span>{formatStarCount(stars)}</span>
         </span>
       </div>
@@ -53,7 +53,7 @@ const visibleTags = [...new Set(tags.map(canonicalizeTag).filter(Boolean))];
     <div class="card-body">
       <h3 class="card-title">
         {title}
-        <ArrowUpRight size={16} class="arrow-icon" />
+        <svg width="16" height="16" class="arrow-icon" aria-hidden="true"><use href="#i-ArrowUpRight" /></svg>
       </h3>
       <p class="card-description">{description}</p>
     </div>

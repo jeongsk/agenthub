@@ -1,0 +1,20 @@
+---
+/** Card가 <use>로 참조하는 아이콘 모음. Card를 쓰는 페이지에 한 번만 넣는다. */
+import * as Icons from '@lucide/astro';
+import { getResolvedSkills } from '../lib/skills';
+
+const skills = await getResolvedSkills();
+const names = new Set(['Terminal', 'ArrowUpRight', 'Star']);
+for (const { data } of skills) if ((Icons as any)[data.icon]) names.add(data.icon);
+---
+
+<svg style="display: none" aria-hidden="true">
+  {[...names].map((name) => {
+    const Icon = (Icons as any)[name];
+    return (
+      <symbol id={`i-${name}`} viewBox="0 0 24 24">
+        <Icon />
+      </symbol>
+    );
+  })}
+</svg>
