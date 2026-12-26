@@ -6,12 +6,23 @@ import '../styles/global.css';
 interface Props {
   title?: string;
   description?: string;
+  type?: 'website' | 'article';
+  /** 404처럼 색인하면 안 되는 페이지 */
+  noindex?: boolean;
+  jsonLd?: Record<string, unknown>[];
 }
 
 const { 
   title = "AgentHub - AI 에이전트 스킬, MCP 도구 & 플러그인 디렉토리", 
-  description = "오픈소스 AI 에이전트 스킬, Model Context Protocol (MCP) 서버, 브라우저 확장 프로그램, 플러그인을 발견하고 공유하세요. 데이터베이스 없이 커뮤니티 기반으로 운영됩니다."
+  description = "오픈소스 AI 에이전트 스킬, Model Context Protocol (MCP) 서버, 브라우저 확장 프로그램, 플러그인을 발견하고 공유하세요. 데이터베이스 없이 커뮤니티 기반으로 운영됩니다.",
+  type = 'website',
+  noindex = false,
+  jsonLd = [],
 } = Astro.props;
+
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const ogImage = new URL('/og-image.png', Astro.site).href;
+const ogImageAlt = 'AgentHub - AI 에이전트 스킬, MCP 서버, 플러그인 디렉토리';
 
 // Google Analytics 4 (GA4) 측정 ID
 const GA_MEASUREMENT_ID = 'G-4W8VHVETKW';
@@ -50,16 +61,23 @@ const GA_MEASUREMENT_ID = 'G-4W8VHVETKW';
     <!-- SEO Optimization -->
     <title>{title}</title>
     <meta name="description" content={description} />
-    <meta name="robots" content="index, follow" />
+    <meta name="robots" content={noindex ? 'noindex' : 'index, follow'} />
+    {!noindex && <link rel="canonical" href={canonical} />}
     
     <!-- Open Graph / Social sharing -->
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={type} />
+    {!noindex && <meta property="og:url" content={canonical} />}
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={ogImageAlt} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:site_name" content="AgentHub - AI 에이전트 도구 디렉토리" />
     
     <!-- Twitter Cards -->
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={ogImage} />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:site" content="@agenthub" />
@@ -67,6 +85,15 @@ const GA_MEASUREMENT_ID = 'G-4W8VHVETKW';
     <!-- Naver / Daum SEO -->
     <meta name="keywords" content="AI 에이전트, MCP 서버, 에이전트 스킬, 플러그인, 오픈소스, Claude, Gemini" />
     <meta property="og:locale" content="ko_KR" />
+
+    {/* 구조화 데이터. '<'를 이스케이프해 본문 값이 script 태그를 닫지 못하게 한다. */}
+    {jsonLd.map((data) => (
+      <script
+        is:inline
+        type="application/ld+json"
+        set:html={JSON.stringify({ '@context': 'https://schema.org', ...data }).replace(/</g, '\\u003c')}
+      />
+    ))}
   </head>
   <body>
     <!-- Background glowing ambient blobs -->

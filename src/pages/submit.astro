@@ -1,4 +1,5 @@
 ---
+import { breadcrumbLd, pageLd } from '../lib/seo';
 import Layout from '../layouts/Layout.astro';
 import { CheckCircle2, FileCode, GitPullRequest, Terminal } from '@lucide/astro';
 import GitHub from '../components/icons/GitHub.astro';
@@ -26,6 +27,7 @@ icon: "Terminal"
 ---
 
 <Layout
+  jsonLd={[pageLd('WebPage', 'GitHub PR로 등록하기', Astro.url, Astro.site), breadcrumbLd(Astro.site, [['GitHub PR로 등록하기', Astro.url.pathname]])]}
   title="GitHub PR로 등록하기 - AgentHub"
   description="AgentHub는 데이터베이스 없이 src/content/tools Markdown 파일에 항목을 추가하는 GitHub PR 방식으로 운영됩니다."
 >

@@ -1,4 +1,5 @@
 ---
+import { breadcrumbLd, pageLd } from '../../lib/seo';
 import Layout from '../../layouts/Layout.astro';
 import Card from '../../components/Card.astro';
 import { ArrowLeft } from '@lucide/astro';
@@ -26,6 +27,10 @@ const summary = summaryParts.join(' · ') || '항목이 없습니다';
 ---
 
 <Layout
+  jsonLd={[
+    pageLd('CollectionPage', `#${tag}`, Astro.url, Astro.site),
+    breadcrumbLd(Astro.site, [['태그', '/tags/'], [`#${tag}`, Astro.url.pathname]]),
+  ]}
   title={`#${tag} 관련 ${total}개 - AgentHub`}
   description={`'${tag}' 태그가 달린 AI 에이전트 도구·블로그 글 ${total}개를 모았습니다. MCP 서버, 에이전트 스킬, CLI 유틸리티 등을 태그로 탐색하세요.`}
 >

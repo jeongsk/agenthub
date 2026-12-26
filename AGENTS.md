@@ -60,6 +60,9 @@ agenthub/
 | `/blog` | `blog.astro` | 블로그 목록 |
 | `/blog/<slug>` | `blog/[slug].astro` | 블로그 글 |
 | `/submit` | `submit.astro` | 도구 등록 안내 |
+| 없는 주소 | `404.astro` | `dist/404.html` — 이 파일이 있어야 Cloudflare Pages가 404 상태로 응답 |
+| `/sitemap.xml` | `sitemap.xml.ts` | 모든 공개 페이지 (새 라우트를 만들면 여기에 추가) |
+| `/llms.txt` | `llms.txt.ts` | AI용 사이트 요약 |
 
 ## 콘텐츠 스키마
 

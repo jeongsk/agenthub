@@ -1,4 +1,5 @@
 ---
+import { breadcrumbLd, pageLd } from '../lib/seo';
 import Layout from '../layouts/Layout.astro';
 import { ArrowRight, BookOpenText, CalendarDays, Clock3, Newspaper, Sparkles } from '@lucide/astro';
 import { getBlogPosts } from '../lib/blog';
@@ -8,6 +9,7 @@ const featuredPost = posts[0];
 ---
 
 <Layout
+  jsonLd={[pageLd('CollectionPage', '블로그', Astro.url, Astro.site), breadcrumbLd(Astro.site, [['블로그', Astro.url.pathname]])]}
   title="블로그 - AgentHub"
   description="AgentHub 블로그에서 AI 에이전트 도구, MCP 서버, 에이전트 스킬, GitOps 레지스트리 운영 노트를 확인하세요."
 >

@@ -1,4 +1,5 @@
 ---
+import { breadcrumbLd, toolLd } from '../../lib/seo';
 import Layout from '../../layouts/Layout.astro';
 import { ArrowLeft, Copy, ExternalLink, Globe, Star } from '@lucide/astro';
 import { render } from 'astro:content';
@@ -21,7 +22,11 @@ const { Content } = await render(skill);
 const data = skill.data;
 const catCfg = CATEGORIES[data.category];
 ---
-<Layout title={`${data.title} - AgentHub Registry`} description={data.description}>
+<Layout
+  title={`${data.title} - AgentHub Registry`}
+  description={data.description}
+  jsonLd={[toolLd(data, Astro.url, Astro.site), breadcrumbLd(Astro.site, [[data.title, Astro.url.pathname]])]}
+>
   <div class="container detail-container">
     <a href="/" class="back-link" id="directory-back-link">
       <ArrowLeft size={16} />
