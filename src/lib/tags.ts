@@ -35,6 +35,14 @@ const DROPPED_TAGS = new Set<string>(CATEGORY_IDS);
 /** 인기 태그(클라우드/강조) 컷오프 — 이 횟수 이상 등장한 태그만 1차 노출 */
 export const TAG_THRESHOLD = 3;
 
+/**
+ * 항목이 TAG_THRESHOLD보다 적은 태그 페이지는 내용이 얇아 색인에서 뺀다(noindex, follow + sitemap 제외).
+ * 2026-12 기준 태그 849개 중 578개가 항목 1개, 124개가 2개였다.
+ */
+export function isThinTag(count: number): boolean {
+  return count < TAG_THRESHOLD;
+}
+
 export interface TagInfo {
   /** 정규화된 대표(canonical) 태그 — 표시·집계 기준 */
   tag: string;

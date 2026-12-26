@@ -10,6 +10,7 @@
     "build": "astro build",
     "validate:content": "node scripts/validate-content.mjs",
     "update:stars": "node scripts/update-stars.mjs",
+    "update:lastmod": "node scripts/update-lastmod.mjs",
     "preview": "astro preview",
     "astro": "astro"
   },

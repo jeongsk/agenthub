@@ -19,6 +19,8 @@ export async function getStaticPaths() {
 
 const { skill } = Astro.props;
 const { Content } = await render(skill);
+// 페이지 제목이 h1이라 본문의 '# 제목'은 h2로 낮춘다(모양은 .md-h1로 유지).
+const bodyHtml = skill.rendered?.html.replace(/<h1\b/g, '<h2 class="md-h1"').replace(/<\/h1>/g, '</h2>');
 const data = skill.data;
 const catCfg = CATEGORIES[data.category];
 ---
@@ -92,7 +94,7 @@ const catCfg = CATEGORIES[data.category];
         <div class="readme-panel glass-card">
           <h2 class="readme-title">문서 & 설치 가이드</h2>
           <div class="markdown-body">
-            <Content />
+            {bodyHtml ? <Fragment set:html={bodyHtml} /> : <Content />}
           </div>
         </div>
       </div>
@@ -151,6 +153,7 @@ const catCfg = CATEGORIES[data.category];
     copyBtn.addEventListener('click', () => {
       navigator.clipboard.writeText(commandText.textContent || '').then(() => {
         copyBtn.classList.add('success');
+        (window as any).gtag?.('event', 'copy_install_command', { tool: window.location.pathname });
         setTimeout(() => copyBtn.classList.remove('success'), 1600);
       });
     });
@@ -310,6 +313,7 @@ const catCfg = CATEGORIES[data.category];
     color: hsl(var(--text-primary));
     margin: 1.2em 0 0.5em;
   }
+  .markdown-body :global(h2.md-h1) { font-size: 2em; }
   .markdown-body :global(p), .markdown-body :global(ul), .markdown-body :global(pre) { margin-bottom: 1em; }
   .markdown-body :global(ul), .markdown-body :global(ol) { padding-left: 1.2rem; }
   .markdown-body :global(code) {

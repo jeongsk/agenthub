@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Card from '../components/Card.astro';
+import CardIcons from '../components/CardIcons.astro';
 import * as Icons from '@lucide/astro';
 import { CATEGORIES, CATEGORY_IDS } from '../lib/registry';
 import { getResolvedSkills } from '../lib/skills';
@@ -45,6 +46,7 @@ const categoryTabs: TabDef[] = CATEGORY_IDS.map((cid) => {
   title="AgentHub - AI 에이전트 도구 & 리소스 디렉토리"
   description="오픈소스 MCP 서버, 에이전트 스킬, 하네스, 유틸리티, 플러그인, 브라우저 확장을 발견하고 공유하세요. 데이터베이스가 필요 없는 GitHub PR 기반 레지스트리입니다."
 >
+  <CardIcons />
   <div class="container main-container">
     <section class="hero-section">
       <div class="hero-badge">
@@ -101,10 +103,7 @@ const categoryTabs: TabDef[] = CATEGORY_IDS.map((cid) => {
         {sortedSkills.map((skill) => (
           <div
             class="grid-item"
-            data-title={skill.data.title.toLowerCase()}
-            data-description={skill.data.description.toLowerCase()}
             data-tags={skill.data.tags.join(' ').toLowerCase()}
-            data-author={skill.data.author.toLowerCase()}
             data-agents={skill.data.compatibleAgents.join(' ').toLowerCase()}
             data-category={skill.data.category}
           >
@@ -190,7 +189,7 @@ const categoryTabs: TabDef[] = CATEGORY_IDS.map((cid) => {
 
   function updateUrlState() {
     const params = new URLSearchParams();
-    if (searchQuery) params.set('q', searchQuery);
+    // 검색어는 주소에 넣지 않는다(방문 통계에 실리지 않게). 상태는 sessionStorage에 남는다.
     if (activeCategory !== 'all') params.set('category', activeCategory);
 
     const queryString = params.toString();
@@ -210,18 +209,36 @@ const categoryTabs: TabDef[] = CATEGORY_IDS.map((cid) => {
     clearSearchButton.hidden = searchInput.value.trim().length === 0;
   }
 
+  // 제목·설명·작성자는 카드에 보이는 글자를 읽는다(HTML에 두 번 싣지 않는다).
+  const searchIndex = new Map<Element, string>(
+    Array.from(gridItems, (node) => {
+      const item = node as HTMLElement;
+      const visible = ['.card-title', '.card-description', '.author-name']
+        .map((selector) => item.querySelector(selector)?.textContent?.trim().toLowerCase() ?? '');
+      return [node, [...visible, item.dataset.tags, item.dataset.agents].join(' ')];
+    }),
+  );
+
+  // 검색어 원문은 보내지 않고, 입력이 멈춘 뒤 글자 수와 결과 수만 보낸다.
+  let searchTimer: number | undefined;
+  function trackSearch() {
+    window.clearTimeout(searchTimer);
+    if (!searchQuery) return;
+    searchTimer = window.setTimeout(() => {
+      (window as any).gtag?.('event', 'directory_search', {
+        query_length: searchQuery.length,
+        results_count: document.querySelectorAll('.grid-item:not(.hide)').length,
+        category: activeCategory,
+      });
+    }, 1200);
+  }
+
   function filterItems() {
     let visibleCount = 0;
 
     gridItems.forEach((itemNode) => {
       const item = itemNode as HTMLElement;
-      const searchable = [
-        item.dataset.title,
-        item.dataset.description,
-        item.dataset.tags,
-        item.dataset.author,
-        item.dataset.agents,
-      ].join(' ');
+      const searchable = searchIndex.get(item) ?? '';
       const matchesSearch = searchable.includes(searchQuery);
       const matchesCategory = activeCategory === 'all' || item.dataset.category === activeCategory;
       const isVisible = matchesSearch && matchesCategory;
@@ -255,6 +272,7 @@ const categoryTabs: TabDef[] = CATEGORY_IDS.map((cid) => {
       persistState();
       filterItems();
       syncClearSearchButton();
+      trackSearch();
     });
   }
 
@@ -276,6 +294,7 @@ const categoryTabs: TabDef[] = CATEGORY_IDS.map((cid) => {
       const currentTarget = event.currentTarget as HTMLButtonElement;
       currentTarget.classList.add('active');
       activeCategory = currentTarget.dataset.category || 'all';
+      (window as any).gtag?.('event', 'category_select', { category: activeCategory });
       updateUrlState();
       persistState();
       filterItems();

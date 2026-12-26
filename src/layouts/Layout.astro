@@ -51,17 +51,28 @@ const GA_MEASUREMENT_ID = 'G-4W8VHVETKW';
 
     <!-- Google Analytics 4 (gtag.js) -->
     <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}></script>
-    <script is:inline define:vars={{ GA_MEASUREMENT_ID }}>
+    {/* 표준 스니펫 그대로: gtag가 전역이어야 이벤트를 보낼 수 있고, Search Console 확인도 ID 문자열을 찾는다. */}
+    <script
+      is:inline
+      set:html={`
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-      gtag('config', GA_MEASUREMENT_ID);
-    </script>
+      // 검색어(?q=)는 GA에 보내지 않는다. 광고 기능과 Google signals는 끈다.
+      var pageUrl = new URL(window.location.href);
+      pageUrl.searchParams.delete('q');
+      gtag('config', '${GA_MEASUREMENT_ID}', {
+        page_location: pageUrl.href,
+        allow_google_signals: false,
+        allow_ad_personalization_signals: false,
+      });
+      `}
+    />
     
     <!-- SEO Optimization -->
     <title>{title}</title>
     <meta name="description" content={description} />
-    <meta name="robots" content={noindex ? 'noindex' : 'index, follow'} />
+    <meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow'} />
     {!noindex && <link rel="canonical" href={canonical} />}
     
     <!-- Open Graph / Social sharing -->
@@ -80,7 +91,6 @@ const GA_MEASUREMENT_ID = 'G-4W8VHVETKW';
     <meta name="twitter:image" content={ogImage} />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
-    <meta name="twitter:site" content="@agenthub" />
     
     <!-- Naver / Daum SEO -->
     <meta name="keywords" content="AI 에이전트, MCP 서버, 에이전트 스킬, 플러그인, 오픈소스, Claude, Gemini" />
@@ -110,6 +120,18 @@ const GA_MEASUREMENT_ID = 'G-4W8VHVETKW';
     
     <!-- Footer component -->
     <Footer />
+
+    <script>
+      // 바깥 링크(GitHub, 웹사이트, Chrome Web Store) 클릭. 주소의 쿼리는 빼고 보낸다.
+      document.addEventListener('click', (event) => {
+        const link = (event.target as Element | null)?.closest?.('a[href]') as HTMLAnchorElement | null;
+        if (!link || !/^https?:$/.test(link.protocol) || link.hostname === window.location.hostname) return;
+        (window as any).gtag?.('event', 'outbound_click', {
+          link_domain: link.hostname,
+          link_url: link.origin + link.pathname,
+        });
+      });
+    </script>
   </body>
 </html>
 

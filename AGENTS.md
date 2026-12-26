@@ -61,7 +61,7 @@ agenthub/
 | `/blog/<slug>` | `blog/[slug].astro` | 블로그 글 |
 | `/submit` | `submit.astro` | 도구 등록 안내 |
 | 없는 주소 | `404.astro` | `dist/404.html` — 이 파일이 있어야 Cloudflare Pages가 404 상태로 응답 |
-| `/sitemap.xml` | `sitemap.xml.ts` | 모든 공개 페이지 (새 라우트를 만들면 여기에 추가) |
+| `/sitemap.xml` | `sitemap.xml.ts` | 색인할 페이지 (새 라우트를 만들면 여기에 추가). 항목이 `TAG_THRESHOLD`(3) 미만인 태그는 `noindex, follow`이고 사이트맵에서 뺀다 |
 | `/llms.txt` | `llms.txt.ts` | AI용 사이트 요약 |
 
 ## 콘텐츠 스키마
@@ -113,6 +113,7 @@ featured: false        # optional, default false
 | `npm run preview` | 빌드된 사이트 미리보기 |
 | `npm run validate:content` | `src/content/tools/*.md` frontmatter 검증 |
 | `npm run update:stars` | `src/data/stars.json` 갱신 (`GITHUB_TOKEN` 환경변수 필요) |
+| `npm run update:lastmod` | `src/data/lastmod.json`(sitemap 수정일) 갱신 — 전체 git 이력 필요, `update-stars` 워크플로가 실행 |
 | `npm run astro` | Astro CLI 직접 실행 |
 
 ## 디자인 시스템 규칙

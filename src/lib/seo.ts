@@ -4,6 +4,7 @@
  */
 import type { CollectionEntry } from 'astro:content';
 import type { BlogPost } from './blog';
+import { repoSlugFromUrl } from './github';
 
 const abs = (path: string | URL, site: URL | undefined) => new URL(path, site).href;
 
@@ -26,12 +27,19 @@ export function breadcrumbLd(site: URL | undefined, trail: [string, string][]) {
 
 export function toolLd(data: CollectionEntry<'skills'>['data'], url: URL, site: URL | undefined) {
   const sameAs = [data.websiteUrl, data.githubUrl, data.chromeWebStoreUrl].filter(Boolean);
-  // 도구마다 성격(앱·스킬·문서 모음)이 달라 특정 소프트웨어 유형으로 단정하지 않는다.
+  // GitHub 저장소가 있으면 소스 코드로, 없으면 유형을 단정하지 않는다.
+  const repo = repoSlugFromUrl(data.githubUrl);
   return {
     ...pageLd('WebPage', data.title, url, site),
     description: data.description,
     keywords: data.tags.join(', '),
-    about: { '@type': 'Thing', name: data.title, description: data.description, ...(sameAs.length && { sameAs }) },
+    mainEntity: {
+      '@type': repo ? 'SoftwareSourceCode' : 'Thing',
+      name: data.title,
+      description: data.description,
+      ...(repo && { codeRepository: data.githubUrl }),
+      ...(sameAs.length && { sameAs }),
+    },
   };
 }
 
