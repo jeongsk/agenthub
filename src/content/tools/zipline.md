@@ -13,13 +13,13 @@ icon: "Terminal"
 
 # Zipline
 
-Zipline은 GitHub Actions 작업을 호스팅 Linux 러너에서 실행하는 서비스입니다. 원격 MCP 서버(`https://zipline.fast/mcp`)를 연결하면 AI 에이전트가 Zipline에서 실행한 작업의 기록과 로그를 확인할 수 있습니다. Streamable HTTP로 연결하므로 로컬에 서버를 설치할 필요가 없습니다.
+Zipline은 GitHub Actions 작업을 호스팅 Linux 러너에서 실행하는 서비스입니다. 원격 MCP 서버(`https://zipline.fast/mcp`)를 연결하면 AI 에이전트가 Zipline에서 실행한 작업의 기록과 로그를 확인하고, 작업을 다시 실행하거나 취소할 수 있습니다. Streamable HTTP로 연결하므로 로컬에 서버를 설치할 필요가 없습니다.
 
 ## 언제 쓰나
 
 - CI가 실패했을 때 에이전트가 작업 로그를 읽고 원인을 찾게 하고 싶을 때
 - 코드를 수정한 뒤 작업을 다시 실행하거나, 필요 없는 실행을 취소하고 싶을 때
-- 실행에 든 비용을 확인하고 싶을 때
+- 실행 목록과 분석 자료를 대화 안에서 확인하고 싶을 때
 
 ## 연결하기
 
@@ -27,7 +27,9 @@ Zipline은 GitHub Actions 작업을 호스팅 Linux 러너에서 실행하는 �
 
 ## 알아둘 점
 
-- Zipline 계정이 필요하며, `runs-on: zipline`으로 Zipline 러너에서 실행한 작업을 대상으로 합니다.
-- Zipline은 소스가 공개되지 않은 유료 서비스입니다. 매달 12,000 vCPU-분은 무료이고, 이후에는 vCPU-분당 $0.001입니다.
-- 처음에는 로그 읽기, 다시 실행, 취소, 캐시와 디스크 삭제만 허용됩니다. 비용 조회 등 나머지 권한은 앱에서 직접 켜야 합니다.
+- Zipline 계정이 필요합니다. `runs-on: zipline`으로 지정해 Zipline 러너에서 실행한 작업이 대상입니다.
+- Zipline은 유료 서비스입니다. 매달 12,000 vCPU-분은 무료이고, 이후에는 vCPU-분당 $0.001입니다.
+- 저장 비용은 따로 있습니다. Actions cache는 조직당 500GiB까지 무료이고 이후에는 GiB당 월 $0.030이며, Docker layer cache와 sticky disk는 GiB당 월 $0.250입니다.
+- 처음에는 로그 읽기, 다시 실행, 취소, 캐시와 디스크 삭제만 허용됩니다. 그 밖의 권한은 직접 켜야 합니다.
 - 연결은 30일 동안 유지되며, 그 후에는 다시 승인해야 합니다.
+- 에이전트가 만들어 준 API 토큰과 sandbox key는 연결을 끊어도 직접 취소할 때까지 계속 작동합니다.
